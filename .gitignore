@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+videos/*.mp4
+videos/*.avi
+keys/*.key
+
+.vs/
