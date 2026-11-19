@@ -38,3 +38,12 @@ print("original size  :", len(data), "bytes")
 print("encrypted size :", len(package), "bytes (original + 12-byte nonce)")
 print("decrypted size :", len(recovered), "bytes")
 print("Round-trip OK  :", recovered == data)
+
+import hashlib
+
+original_hash = hashlib.sha256(data).hexdigest()
+decrypted_hash = hashlib.sha256(recovered).hexdigest()
+
+print("SHA-256 original :", original_hash)
+print("SHA-256 decrypted:", decrypted_hash)
+print("Hashes match     :", original_hash == decrypted_hash)
