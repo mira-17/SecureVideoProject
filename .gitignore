@@ -229,3 +229,4 @@ keys/*.key
 
 Test_Files/small.enc
 Test_Files/small_decrypted.txt
+Test_Files/*.key

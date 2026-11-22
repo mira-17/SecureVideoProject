@@ -23,12 +23,10 @@ nonce = secrets.token_bytes(12)
 ciphertext = chacha20_encrypt(key, nonce, data)
 
 # 4. save nonce + ciphertext into the encrypted file
-with open(ENCRYPTED_FILE, "wb") as f:
-    f.write(nonce + ciphertext)
+with open(ENCRYPTED_FILE, "wb") as f: f.write(nonce + ciphertext)
 
 # 5. read the encrypted file back
-with open(ENCRYPTED_FILE, "rb") as f:
-    package = f.read()
+with open(ENCRYPTED_FILE, "rb") as f: package = f.read()
 
 # 6. split: first 12 bytes = nonce, rest = ciphertext
 recv_nonce = package[:12]
