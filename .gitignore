@@ -229,4 +229,7 @@ keys/*.key
 
 Test_Files/small.enc
 Test_Files/small_decrypted.txt
+Test_Files/extracted_payload.bin
+Test_Files/recovered.txt
+Test_Files/recovered_*
 Test_Files/*.key
