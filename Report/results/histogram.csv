@@ -1,0 +1,7 @@
+frames,channel,correlation,chi_square_distance,max_bin_change_percent,chi_attack_p_cover,chi_attack_p_stego
+frame 0 (fully embedded),R,0.955339,0.00554371,0.493707,0,0.99977
+frame 0 (fully embedded),G,0.77847,0.0174397,2.21452,0,0.999732
+frame 0 (fully embedded),B,0.856291,0.0111729,1.83887,0,1
+frame 2 (no data),R,1,0,0,0,0
+frame 2 (no data),G,1,0,0,0,0
+frame 2 (no data),B,1,0,0,0,0
