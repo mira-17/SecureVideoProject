@@ -1,0 +1,4 @@
+file,payload_bytes,embed_s,embed_cpu_s,extract_s,extract_cpu_s,extract_peak_mb
+small,1048,0.889083,0.25,0.150133,0.59375,2.63958
+medium,51641,0.906154,0.140625,0.347296,0.796875,2.7366
+large,516986,0.871124,0.1875,2.58078,3.15625,5.6437

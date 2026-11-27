@@ -1,0 +1,3 @@
+fill_percent,payload_bytes,frames_with_data,psnr_whole_video_db,psnr_data_frames_db,ssim_data_frames,recovered
+0.1,10367,1,81.132,66.3608,0.999883,yes
+1,103679,1,71.1436,56.3724,0.998537,yes

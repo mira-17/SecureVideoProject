@@ -1,0 +1,15 @@
+algorithm,wrong_key_type,exception,message,output_file_written
+rc4,random_key,ValueError,Incorrect key or corrupted data,False
+rc4,one_bit_flipped,ValueError,Incorrect key or corrupted data,False
+rc4,all_zero_key,ValueError,Incorrect key or corrupted data,False
+rc4,too_short_key,ValueError,Incorrect key or corrupted data,False
+rc4,too_long_key,ValueError,Incorrect key or corrupted data,False
+des,random_key,ValueError,Incorrect key or corrupted data,False
+des,one_bit_flipped,ValueError,Incorrect key or corrupted data,False
+des,all_zero_key,ValueError,Incorrect key or corrupted data,False
+des,too_short_key,ValueError,Incorrect key or corrupted data,False
+des,too_long_key,ValueError,Incorrect key or corrupted data,False
+chacha20,random_key,ValueError,Incorrect key or corrupted data,False
+chacha20,one_bit_flipped,ValueError,Incorrect key or corrupted data,False
+chacha20,all_zero_key,ValueError,Incorrect key or corrupted data,False
+chacha20,too_short_key,ValueError,Incorrect key or corrupted data,False

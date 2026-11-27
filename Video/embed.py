@@ -39,9 +39,30 @@ def get_video_info(video_path):
    width = int(info["width"])
    height = int(info["height"])
    frame_rate = info["r_frame_rate"]
-   frame_count = int(info["nb_frames"])
+   # MKV (and some other containers) do not store the frame count,
+   # so ffprobe returns no nb_frames. In that case count the frames.
+   frame_count = info.get("nb_frames")
+   if frame_count in (None, "", "N/A"):
+       frame_count = count_frames(video_path)
+   frame_count = int(frame_count)
 
    return width, height, frame_rate, frame_count
+
+
+"""Count the frames by decoding the video (used when the container has no frame count)"""
+def count_frames(video_path):
+   command = ["ffprobe",
+              "-v", "error",
+              "-select_streams", "v:0",
+              "-count_frames",
+              "-show_entries", "stream=nb_read_frames",
+              "-of", "json",
+              video_path, ]
+   result = subprocess.run(command,
+                           capture_output = True,
+                           text = True,
+                           check = True)
+   return int(json.loads(result.stdout)["streams"][0]["nb_read_frames"])
 
 
 
