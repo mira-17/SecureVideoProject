@@ -233,3 +233,5 @@ Test_Files/extracted_payload.bin
 Test_Files/recovered.txt
 Test_Files/recovered_*
 Test_Files/*.key
+
+*.pdf

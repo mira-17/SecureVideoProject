@@ -1,11 +1,7 @@
 algorithm,bits_flipped,outcome,plaintext_bytes_wrong
 rc4,1,undetected: data corrupted,1
-rc4,10,undetected: data corrupted,10
 rc4,100,undetected: data corrupted,100
 des,1,undetected: data corrupted,9
-des,100,undetected: data corrupted,895
-des,10,undetected: data corrupted,90
-des,100,undetected: data corrupted,897
+des,100,undetected: data corrupted,898
 chacha20,1,undetected: data corrupted,1
-chacha20,10,undetected: data corrupted,10
 chacha20,100,undetected: data corrupted,100
