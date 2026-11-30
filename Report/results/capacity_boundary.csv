@@ -1,4 +1,4 @@
 video,capacity_bytes,payload_bytes,result
 64x36 x 2 frames,1723,1723,accepted and recovered
 64x36 x 2 frames,1723,1724,rejected (Payload too large)
-cover 1280x720 x 30 frames,10367995,10367995,"max payload = 10,367,995 bytes (9.9 MB)"
+cover 1280x720 x 333 frames,115084795,115084795,"max payload = 115,084,795 bytes (109.8 MB)"
