@@ -1,5 +1,8 @@
 case,ber,outcome,error
 lossless re-save (FFV1 .mkv),0,recovered,
+"H.264 MP4 compression, crf 18",0.498993,clean error,ExtractionError: Payload length (1817940423 bytes) exceeds the safety limit (536870912 bytes). Check the video and header format.
+first frame lost,0.499356,clean error,ExtractionError: Payload length (2086108663 bytes) exceeds the safety limit (536870912 bytes). Check the video and header format.
+4 KB of file bytes damaged,0.159608,WRONG DATA ACCEPTED,
 "H.264 MP4 compression, crf 0",0.525433,clean error,ExtractionError: Payload length (2681085271 bytes) exceeds the safety limit (536870912 bytes). Check the video and header format.
 "H.264 MP4 compression, crf 18",0.499829,clean error,ExtractionError: Payload length (1222559164 bytes) exceeds the safety limit (536870912 bytes). Check the video and header format.
 "H.264 MP4 compression, crf 28",0.49837,clean error,ExtractionError: Payload length (1226506919 bytes) exceeds the safety limit (536870912 bytes). Check the video and header format.
