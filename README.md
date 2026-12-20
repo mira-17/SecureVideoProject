@@ -51,7 +51,3 @@ To run the tests:
 ```
 pytest Tests
 ```
-
-## My part
-
-I wrote `main.py`, prepared the lossless cover video, defined how the stego video is stored, and wrote the ChaCha20 (RFC 8439), integration and end-to-end tests.
